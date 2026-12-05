@@ -1,3 +1,4 @@
 # idgs-secretariat
 
-Scaffold landing in PR #1. Live now at https://idgs-secretariat.vercel.app.
+IDGS secretariat (admin). Role-gated. Next.js 15 + Supabase.
+Live: https://idgs-secretariat.vercel.app
